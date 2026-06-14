@@ -1,0 +1,6 @@
+{
+  "name": "象棋暗棋 (Chinese Chess Anqi)",
+  "description": "一個精美且具備本地 AI 智能對手、雙人對戰模式、完整的吃子規則指引與合成音效的經典象棋暗棋遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

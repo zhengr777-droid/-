@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-gold-hover: #F3E5AB;
+  --color-bronze: #332A1E;
+  --color-lacquer: #1A1612;
+  --color-wood: #2A241D;
+  --color-antique: #E0D8CC;
+  --font-serif: "Noto Serif TC", "Playfair Display", "Georgia", serif;
+  --font-sans: "Space Grotesk", "Inter", sans-serif;
+}
+
+/* 3D Coin-flip classes for wooden chess tokens */
+.transform-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
